@@ -1,11 +1,28 @@
-<div align="center">
+# Cinematographer Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A professional portfolio website for Cinematographer Koo Sung-min.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Dynamic Content**: Manage all text and projects via the Admin panel.
+- **Project Management**: Add, edit, and delete projects with multiple video links and images.
+- **Equipment List**: Categorized equipment management.
+- **Responsive Design**: Optimized for all devices with a minimalist, high-end aesthetic.
+- **Admin Panel**: Secure management of site content.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Admin Access
 
-</div>
+- **URL**: `/admin`
+- **Password**: `0901`
+
+## Tech Stack
+
+- **Frontend**: React, Tailwind CSS, Lucide React, Framer Motion.
+- **Backend**: Node.js, Express.
+- **Database**: SQLite (better-sqlite3).
+- **Build Tool**: Vite.
+
+## Deployment Notes
+
+- The app is configured for full-stack execution in the AI Studio environment.
+- For deployment to Netlify, use the provided `netlify.toml` and functions. Note that the SQLite database requires a persistent backend; the Netlify functions currently act as a proxy to the main server.
